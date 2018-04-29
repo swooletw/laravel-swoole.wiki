@@ -3,7 +3,7 @@ Welcome to the Laravel Swoole Wiki!
 ## Table of Contents
 
 * [1. Introduction](https://github.com/swooletw/laravel-swoole/wiki/1.-Introduction)
-* [2. Structure and Lifecycle](https://github.com/swooletw/laravel-swoole/wiki/2.-Structure-and-Lifecycle)
+* [2. Swoole Structure](https://github.com/swooletw/laravel-swoole/wiki/2.-Swoole-Structure)
 * [3. Data Sharing](https://github.com/swooletw/laravel-swoole/wiki/3.-Data-Sharing)
 * [4. Installation](https://github.com/swooletw/laravel-swoole/wiki/4.-Installation)
 * [5. Configuration](https://github.com/swooletw/laravel-swoole/wiki/5.-Configuration)
