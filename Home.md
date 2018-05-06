@@ -12,3 +12,4 @@ Welcome to the Laravel Swoole Wiki!
 * [8. Facades](https://github.com/swooletw/laravel-swoole/wiki/8.-Facades)
 * [9. Nginx Configuration](https://github.com/swooletw/laravel-swoole/wiki/9.-Nginx-Configuration)
 * [10. Notices](https://github.com/swooletw/laravel-swoole/wiki/Z10.-Notices)
+* [Appendix - Issues Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z2.-Issues-Guideline)
