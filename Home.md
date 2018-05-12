@@ -13,3 +13,4 @@ Welcome to the Laravel Swoole Wiki!
 * [9. Nginx Configuration](https://github.com/swooletw/laravel-swoole/wiki/9.-Nginx-Configuration)
 * [10. Notices](https://github.com/swooletw/laravel-swoole/wiki/Z1.-Notices)
 * [Appendix - Issues Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z2.-Issues-Guideline)
+* [Appendix - Debug Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z3.-Debug-Guideline)
