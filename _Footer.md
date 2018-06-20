@@ -1,1 +1,0 @@
-proxy_pass http://127.0.0.1:1215$suffix?$query_string;
