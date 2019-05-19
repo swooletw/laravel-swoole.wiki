@@ -12,7 +12,7 @@ Welcome to the Laravel Swoole Wiki!
 * [8. Facades](https://github.com/swooletw/laravel-swoole/wiki/8.-Facades)
 * [9. Nginx Configuration](https://github.com/swooletw/laravel-swoole/wiki/9.-Nginx-Configuration)
 * [10. Notices](https://github.com/swooletw/laravel-swoole/wiki/Z1.-Notices)
-* [11. Swoole Driver for Queue](https://github.com/swooletw/laravel-swoole/wiki/11.-Swoole-Driver-for-Queue)
 * [Appendix - Issues Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z2.-Issues-Guideline)
 * [Appendix - Debug Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z3.-Debug-Guideline)
 * [Appendix - Q&A](https://github.com/swooletw/laravel-swoole/wiki/Z4.-Q&A)
+* [Appendix - Sub Features](https://github.com/swooletw/laravel-swoole/wiki/Z5.-Sub-Features)
