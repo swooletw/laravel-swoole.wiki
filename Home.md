@@ -15,4 +15,4 @@ Welcome to the Laravel Swoole Wiki!
 * [Appendix - Issues Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z2.-Issues-Guideline)
 * [Appendix - Debug Guideline](https://github.com/swooletw/laravel-swoole/wiki/Z3.-Debug-Guideline)
 * [Appendix - Q&A](https://github.com/swooletw/laravel-swoole/wiki/Z4.-Q&A)
-* [Appendix - Sub Features](https://github.com/swooletw/laravel-swoole/wiki/Z5.-Others)
+* [Appendix - Others](https://github.com/swooletw/laravel-swoole/wiki/Z5.-Others)
